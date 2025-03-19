@@ -27,7 +27,7 @@
     border-radius: 50%;
     background: rgba(255, 255, 255, 0.8);
     box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
-    animation: rise 4s linear infinite, flicker 1.5s infinite;
+    animation: rise 4s linear infinite, flicker 1.5s infinite, fadeOut 8s forwards;
 }
 
 .full-screen-container {
@@ -97,6 +97,15 @@
     }
     50% {
       opacity: 1;
+    }
+}
+
+@keyframes fadeOut {
+    0% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
     }
 }
 
