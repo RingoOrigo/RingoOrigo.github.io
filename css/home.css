@@ -52,7 +52,7 @@
 }
 
 .logo-container img {
-    width: 60%;
+    width: 60vw;
     padding-right: 12.5%;
     padding-left: 12.5%;
     height: auto;
@@ -143,7 +143,7 @@
 }
 
 html {
-    background-image: url("../res/img/bg_dark_LAND.png");
+    background-image: url("../res/img/bg_dark_LAND.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -171,7 +171,7 @@ html {
     }
     
     .logo-container img {
-        width: 80%;
+        width: 80vw;
     }
 
     .menu a {
@@ -179,7 +179,7 @@ html {
     }
 
     html {
-        background-image: url("../res/img/bg_dark_PORT.png");
+        background-image: url("../res/img/bg_dark_PORT.webp");
         background-size: cover;
         background-color: var(--nierBlack);
         background-position: center;
