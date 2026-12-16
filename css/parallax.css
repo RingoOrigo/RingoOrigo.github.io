@@ -1,0 +1,21 @@
+/*
+    I am trying something new by splitting up repeatedly used features into their own separate CSS files.
+    This houses all information regarding the parallax effects that take place on page backgrounds,
+    and while not exactly parallax, also contained here is the hover/tilting effet present on images.
+*/
+
+.parallax-container {
+    /* To allow for proper parallax, the container must be slightly larger than the actual screen. */
+    width: 110vw;
+    height: 110vh;
+    
+    /* This is default background information. The background itself must be set later. */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+
+    left: -10vw;
+    top: -10vh;
+
+    position: absolute;
+}
