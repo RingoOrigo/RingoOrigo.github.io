@@ -1,0 +1,17 @@
+/* Normal text implementation for Helvetica Neue */
+@font-face {
+    font-family: "Helvetica Neue";
+    src: url("../res/fon/HelveticaNeue-Medium.woff2") format("woff2");
+
+    font-style: normal;
+    font-weight: normal;
+}
+
+/* Bold text this time */
+@font-face {
+    font-family: "Helvetica Neue";
+    src: url("../res/fon/HelveticaNeue-Bold.woff2") format("woff2");
+
+    font-style: normal;
+    font-weight: bold;
+}
